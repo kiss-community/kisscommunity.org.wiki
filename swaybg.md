@@ -1,5 +1,3 @@
-# Swaybg
-
 Swaybg is a wallpaper utility for Wayland compositors.
 
 
