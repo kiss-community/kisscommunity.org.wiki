@@ -1,4 +1,4 @@
-Documentation and information about software packaged on [https://github.com/kiss-community/community](https://github.com/kiss-community/community) maintained by the community. If you are the maintainer of a package please feel free to add it below.
+Documentation and information about software packaged on [https://github.com/kiss-community/community](https://github.com/kiss-community/community) maintained by the community. If you are the maintainer of a package please feel free to add it below, just make sure to follow the format used in the already existing wiki pages.
 ***
 
 ### IRC and chat
