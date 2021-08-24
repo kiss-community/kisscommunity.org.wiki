@@ -1,5 +1,3 @@
-# Weechat
-
 Weechat is an open source highly extensible terminal IRC client for UNIX-like and Windows operating systems. 
 
 
