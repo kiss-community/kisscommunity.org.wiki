@@ -1,1 +1,7 @@
-[DigitalOcean][]
+# Cloud
+
+[DigitalOcean]()
+
+# Laptop
+
+[Thinkpad]()
