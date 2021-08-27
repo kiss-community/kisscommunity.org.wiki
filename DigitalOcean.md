@@ -1,6 +1,6 @@
-# here is a quick build/install log to getting kiss up and running on digital ocean
+# KISS on a DigitalOcean Droplet
 
-# 1. Create a digitalocean droplet
+# 1. Create the Droplet
 
 I recommend using way more than the default cpu for install, then migrate to a smaller instance afterwards
 
@@ -108,6 +108,7 @@ I recommend using way more than the default cpu for install, then migrate to a s
 
 # 3. Power off, backup, and boot
 
+    passwd # make sure to set a password
     dropletid=$(doctl compute droplet get kiss --format ID --no-header)
     doctl compute droplet power-off $dropletid
     doctl compute droplet-action snapshot $dropletid
