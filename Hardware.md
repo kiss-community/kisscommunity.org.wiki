@@ -1,6 +1,6 @@
 # Cloud
 
-[DigitalOcean]()
+[DigitalOcean](DigitalOcean)
 
 # Laptop
 
